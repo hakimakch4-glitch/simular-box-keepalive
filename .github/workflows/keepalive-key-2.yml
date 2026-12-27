@@ -21,7 +21,7 @@ jobs:
 
       - name: Send activity signal (box_status) + auto-wake
         env:
-          SIMULAR_KEY_2: ${{ secrets.SIMULAR_KEY_2 }}
+          SIMULAR_KEY: ${{ secrets.SIMULAR_KEY_2 }}
           SIMULAR_BOX: ${{ secrets.SIMULAR_BOX }}
         run: python3 -u simular_keepalive_key.py
 
